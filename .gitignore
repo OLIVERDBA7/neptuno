@@ -1,0 +1,45 @@
+# ============================================================
+# NEPTUNO - .gitignore
+# ============================================================
+
+# Archivos de configuración con datos sensibles
+config/.env
+config/local.php
+
+# Uploads de usuarios (no subir al repo)
+public/assets/uploads/
+
+# Logs
+*.log
+logs/
+
+# Dependencias (si usas Composer)
+vendor/
+
+# Caché
+.cache/
+cache/
+
+# IDE y editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PHP
+*.php~ 
+.phpunit.result.cache
+
+# Node (si usas npm)
+node_modules/
+npm-debug.log
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
